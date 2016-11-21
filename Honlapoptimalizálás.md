@@ -10,4 +10,6 @@ A szövegcentrikus, az értelmezés felől végzett optimalizáláson túl szük
 
 Bízhatunk tehát abban, ha oldalunk sok és változatos információt ad tárgyáról, ha sokoldalúan használja a téma kulcskifejezéseit, szerepelteti őket a kiemelésekben és megfelelően fontos ismereteket közöl, akkor ezt a keresőkirály előre sorolással honorálja, így wboldalunk akár a Google első oldalára is kerülhet a gondos honlapoptimalizálás eljárásainak köszönhetően.
 
-[Google mobil marketing: organikus keresőtalálat optimalizálás - tömeges sms](http://tomeges-sms-kuldes.hu/mi-a-mobilmarketing/)
+* [honlap keresőoptimalizálás - Google első helyre kerülés - top10 - sms-kampány](http://honlapoptimalizalas.blog.hu/)
+
+* [Google mobil marketing: organikus keresőtalálat optimalizálás - tömeges sms](http://tomeges-sms-kuldes.hu/mi-a-mobilmarketing/)
