@@ -14,3 +14,6 @@ A kifejezés angol eredetű: Search Engine Optimization, ami magyar fordításba
 * tegyen eleget a kiválasztott kulcsszavak reprezentációjára vonatkozó szabáloknak
 
 A keresőcég irányelvei, vezető embereinek nyilatkozatai sok kijelentést és tiltást tartalmaznak, melyeket ajánlatos komolyan venni a kulcsszavas Google keresőoptimalizálás (honlap optimalizálás + kreatív linképítés) területén. Üzleti szempontból óruási a jelentősége a Google-keresőben elért top helyezésnek. Nem mindegy, egy cég vagy vállalkozó honlapja a találati lista hányadik helyén szerepel. Ha [keresőoptimalizálással az első Google-oldalra kerül](http://seo.balladium.hu/google-keresooptimalizalas/elso-oldal/), azt méltán tekintheti nagy eredménynek.
+
+# A keresőoptimalizálás célja:
+a weboldalak organikus helyezésének javítása, hatékony feljuttatása a Google első találati oldalára, lehetőség szerint az első helyére. Az oldal tartalma: hatékony _weblap optimalizálás_ egyéni SEO-módszerekkel: ingyenes tippek, szakmai fogások, SEO-tanácsadás a honlapoptimalizálás és a Google-Seo témakörében. Keresse a szakértől, kövesse a fentebb megadott linket.
