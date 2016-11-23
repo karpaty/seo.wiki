@@ -1,8 +1,8 @@
 A rendszer alá tartozó főbb honlapok:
 
 
-* [Mi a Google keresőoptimalizálás? SEO alapok kezdőknek](https://github.com/karpaty/seo/wiki/Google-keres%C5%91-optimaliz%C3%A1l%C3%A1s)
+* [Mi a Google keresőoptimalizálás? SEO alapok kezdőknek](https://github.com/karpaty/seo/wiki/Google-keres%C5%91-optimaliz%C3%A1l%C3%A1s) - Google-helyezések javítása, első keresőtalálati eredményoldalra kerülés
 
-* [Honlapoptimalizálás](https://github.com/karpaty/seo/wiki/Honlapoptimaliz%C3%A1l%C3%A1s)
+* [Honlapoptimalizálás](https://github.com/karpaty/seo/wiki/Honlapoptimaliz%C3%A1l%C3%A1s) - weboldalak optimalizálása releváns tartalom kialakításával
 
-* [Télikert gyártás - Terasz beépítés ára](https://github.com/karpaty/seo/wiki/T%C3%A9likert---Teraszbe%C3%A9p%C3%ADt%C3%A9s-%C3%A1ra) - Télikertek tervezése, elkészítése, helyszíni beszerelése
+* [Télikert gyártás - Terasz beépítés ára](https://github.com/karpaty/seo/wiki/T%C3%A9likert:-Teraszbe%C3%A9p%C3%ADt%C3%A9s-%C3%A1ra) - Télikertek tervezése, elkészítése, helyszíni beszerelése
