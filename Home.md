@@ -1,1 +1,1 @@
-Welcome to the seo wiki!
+A rendszer alá tartozó főbb honlapok:
