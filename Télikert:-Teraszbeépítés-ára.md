@@ -5,6 +5,8 @@ A télikertekké kialakított üvegszobák lakásunk díszei, amelyekben tetszé
 
 ## Növények a beépített teraszon
 
+![növények a télikertben - terasz](http://telikertepites.net/wp-content/uploads/2016/10/telikert-banan-300x200.jpg)
+
 Sokan csak azért építtetik be teraszukat, hogy legyen hová tenni a szobanövényeket, vagy hogy a fűtési számla csökkentése céljából a lakásunk és a külvilág közé hőszigetelő, egyben energiatakarékos lakásrészt hozzunk létre. Mivel a télikertet megújuló energia, a napfény fűti, így az ára megtérül néhány év alatt, és a természet megóvása terén is zöldmarketing megoldást találtunk a terasz beépítésével.
 
 A délszaki dísz- és szoba-növények elhelyezése a beépített teraszon nem igényel kertészmérnöki diplomát, de lakberendezői tudás nem árt hozzá. Például a *műanyag padlóburkolat* a télikertben minden évszakban és körülmény között megfelelő választás. A műanyag padló burkolat kellemes berendezése a terasz beépítésnek és könnyen lefektethető a lakás bármely helyiségében kedvező áron, bárki építkező számára elérhető módon akár banki hitelre is. [A terasz beépítés téli ára](http://telikertepites.net/teraszbeepites/) akciós kedvezményben részesülhet budapesti lakosok számára.
