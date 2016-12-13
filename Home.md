@@ -5,4 +5,6 @@ A rendszer alá tartozó főbb honlapok:
 
 * [Honlapoptimalizálás](https://github.com/karpaty/seo/wiki/Honlapoptimaliz%C3%A1l%C3%A1s) - weboldalak optimalizálása releváns tartalom kialakításával
 
+* [Laptop kijelző hiba](https://github.com/karpaty/seo/wiki/Laptop-kijelz%C5%91-hiba-elh%C3%A1r%C3%ADt%C3%A1sa) - elhárítás, szervizelés. Alkatrészcsere Budapest - laptop hardver szerviz: töltő, billentyűzet, akkumulátor
+
 * [Télikert gyártás - Terasz beépítés ára](https://github.com/karpaty/seo/wiki/T%C3%A9likert:-Teraszbe%C3%A9p%C3%ADt%C3%A9s-%C3%A1ra) - Télikertek tervezése, elkészítése, helyszíni beszerelése
