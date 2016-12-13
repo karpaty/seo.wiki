@@ -1,5 +1,5 @@
 # Mi a laptop és mi a kijelzője?
-Kezdjük az alapokkal. A **LAPTOP** olyan táskaszámítógép, amely hordozható személyi számítógépként (PC) szolgál és teljes értékű komputerfunkciókkal rendelkezik. Kompakt kiszerelése alkalmassá teszi nemcsak a szállításra, hanem arra is, hogy szinte bárhol használhassuk.
+Kezdjük az alapokkal. A **LAPTOP olyan táskaszámítógép**, amely hordozható személyi computerként (PC) szolgál és teljes értékű komputerfunkciókkal rendelkezik. Kompakt kiszerelése alkalmassá teszi nemcsak a szállításra, hanem arra is, hogy szinte bárhol használhassuk.
 A LAPTOP KIJELZŐ a hordozható készülék monitorja, képernyője; olyan megjelenítő felület, amely lehetővé teszi a futó programok ellenőrzését és irányítását, adatok lehívását, információcserét a gép egységeivel, adatleolvasáson kívül ugyanis egér és képernyő billentyűzet segítségével adatok bevitelre is használható. Énnél is több funkciót láthatnak el az úgynevezett érintőképernyővel felszerelt notebookok. 
 
 ## A laptop használata, alkalmazása
