@@ -9,7 +9,7 @@ Megbízható notebook az, amelyet rendszeresen karbantartanak. Évente érdemes 
 ## A laptop akkumulátor üzemideje ##
 A laptop elektromos hálózat nélküli üzemideje az akkumulátor teljesítményétől függ. Minél nagyobb méretű az akkumulátor, és kisebb a processzor valamint a grafikus kártya teljesítménye, annál hosszabb ideig működőképes az eszközbe szerelt akkumulátor. 
 
-A kijelző optimális fényereje mellett az ultrabookok és nem drága [használt notebookok akkumulátoros](https://www.laptophardware.hu/laptop-akkumulator.html) üzemideje elérheti a 6 órát, a legújabb játékok futtatására alkalmas készülékeké pedig legfeljebb 4 órát. Fontos tudnunk, hogy a processzor teljesítményének növelésével rohamosan csökken az akkumulátor üzemideje. 
+A kijelző optimális fényereje mellett az ultrabookok és nem drága [használt notebookok akkumulátor töltős](http://autoberles-budapest.com/laptop/) üzemideje elérheti a 6 órát, a legújabb játékok futtatására alkalmas készülékeké pedig legfeljebb 4 órát. Fontos tudnunk, hogy a processzor teljesítményének növelésével rohamosan csökken az akkumulátor üzemideje. 
 
 Tartsuk szem előtt, ha megfelel számunkra a kiválasztott laptop külseje, videokártyája, processzora, kijelzője és akkumulátora, de közben kevés a memória, illetve a merevlemez kapacitása, akkor bármikor bővíthetjük egy memórialappal, illetve egy SSD-vel. Természetesen mindez további kiadásokkal jár, de eközben igényeinket mindenben kielégítő laptopot kapunk. Fontos a megfelelően erős processzor kiválasztása, mivel notebookokban ez a tartozék csak nehezen, vagy egyáltalán nem cserélhető. 
 
