@@ -1,3 +1,16 @@
+**## Szerviz-szolgáltatások Budapesten**
+## Alaplap szintű szerelés, javítás
+A művelet költsége: előzetes javítási árajánlat alapján. Átfutási idő 3-15 munkanap.
+## Laptop tisztítás:
+Teljes notebook tisztítás: portalanítás, hővezetés javítás, külső tisztítás, billentyűzet tisztítás.
+A művelet költsége helyben kalkulálás és óradíj szerint. A tisztítás megvárható. kb: 20-60 perc
+## Laptop hűtő ventilátor csere:
+Hangos, kerregő vagy teljesen megállt ventilátorok, hűtőegységek cseréje.
+A művelet költsége: függ a laptop típusától
+## DC-tápaljzat csere:
+Törött, leégett, megrongálódott tápcsatlakozó cseréje. A művelet költsége: a helyben kalkulált ár tartalmazza az új tápaljzat árát is
+Átfutási idő 2-3 munkanap. Bővebb információ a szolgáltatásunkról az alábbi linken tálalható: Laptop szerviz
+
 # Laptop akkumulátor webáruház és notebook szaküzlet
 
 ## Tíz +1 ok, hogy miért nálunk vásárolj laptop akkut
@@ -18,3 +31,6 @@ Kiváló minőségű (A+) Japán cellákból készült Asus laptop akkumulátor 
 Kiváló minőségű (A+) Japán cellákból készült Dell J1KND laptop akkumulátor. Dell Inspiron N5010 laptop akkumulátor, új, gyárival megegyező minőségű helyettesítő, 6 cellás (4400mAh), ezért a cellák fokozottan érzékenyek a fagypont alatti és a szobahőmérséklet feletti tartományokra.
 
 További részletek: Akku szervíz és szaküzlet Budapest [Laptophardware és notebook akkumulátor csere azonnal készletről. Gyors kiszállítás, garancia.](https://www.laptophardware.hu/laptop-akkumulator)
+
+Alkatrészek: _AC adapter, Akku bank, Alsó burkolat, Felső burkolat, Használt Notebook, alaplap, autós töltő, Billentyűzet, CMOS elem, DC jack aljzat, dokkoló, DVD Hűtés, HDD adapter, kijelző védő fólia, LCD inverter, mobilinternet modem, laptop processzor, szerviz alkatrész, tartozék, videokártya, WIFI kártya, winchester, zsanér, LCD kábel, SSD (Solid-State Drive), _
+_Tablet autós töltő, Tablet DC jack aljazat, Tablet töltő _
