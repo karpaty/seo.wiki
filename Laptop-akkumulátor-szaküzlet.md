@@ -1,4 +1,4 @@
-**## Szerviz-szolgáltatások Budapesten**
+## **Szerviz-szolgáltatások Budapesten**
 ## Alaplap szintű szerelés, javítás
 A művelet költsége: előzetes javítási árajánlat alapján. Átfutási idő 3-15 munkanap.
 ## Laptop tisztítás:
