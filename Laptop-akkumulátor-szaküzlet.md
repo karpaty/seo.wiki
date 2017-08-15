@@ -1,4 +1,6 @@
 ## **Szerviz-szolgáltatások Budapesten**
+Laptopszervíz Budapest három pontján: Notebook és tablet készülékek szerelése, javítása, alkatrészcsere. Minden javítóműhely megfelelő arukészlettel rendelkezik, a központi alkatrészraktár kínálata pedig egyik egyedülálló nemcsak a fővárosban, hanem Magyarországon is. PC SERVICE BP - professzionális számítástechnikai szaküzlet és szervizszolgálat
+![laptop akkumulátor budapest](https://web.archive.org/web/20170606203543im_/https://www.laptophardware.hu/thumb/?src=%2Ffiles%2Fimages_product%2Fshared%2Fdell-inspiron-3521-5521-vostro-2521-utangyartott-uj-6-cellas-laptop-akkumulator-type-mr90y-6hy59infonelkuljpg.jpg&w=400&hash=7b3146ada7f25156658c72c3946da1d7) 
 ## Alaplap szintű szerelés, javítás
 A művelet költsége: előzetes javítási árajánlat alapján. Átfutási idő 3-15 munkanap.
 ## Laptop tisztítás:
