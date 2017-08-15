@@ -1,4 +1,4 @@
-# Laptop akkumulátor webáruház és notebook szaküzletek
+# Laptop akkumulátor webáruház és notebook szaküzlet
 
 ## Tíz +1 ok, hogy miért nálunk vásárolj laptop akkut
 ### Azért:
@@ -17,4 +17,4 @@ Kiváló minőségű (A+) Japán cellákból készült Asus laptop akkumulátor 
 1. Mert a megvásárolandó Gateway laptop akkumulátor élettartama sem csökken, a Laptop-Szerviz-Budapest kínálatában Dell Inspiron N5010 laptop akkumulátor, új, gyárival megegyező minőségű helyettesítő, 6 cellás (4400mAh)
 Kiváló minőségű (A+) Japán cellákból készült Dell J1KND laptop akkumulátor. Dell Inspiron N5010 laptop akkumulátor, új, gyárival megegyező minőségű helyettesítő, 6 cellás (4400mAh), ezért a cellák fokozottan érzékenyek a fagypont alatti és a szobahőmérséklet feletti tartományokra.
 
-További részletek: [Laptophardware és notebook akkumulátor csere azonnal készletről. Gyors kiszállítás, garancia.](https://www.laptophardware.hu/laptop-akkumulator)
+További részletek: Akku szervíz és szaküzlet Budapest [Laptophardware és notebook akkumulátor csere azonnal készletről. Gyors kiszállítás, garancia.](https://www.laptophardware.hu/laptop-akkumulator)
