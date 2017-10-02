@@ -29,7 +29,8 @@ Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere vol
 
 Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!> 
 
-A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
+## Beszélő a rendszerváltás után
+A korábban szamizdatkiadványként megjelenő és ekként terjesztett, sokszor elkobzott Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
 
 Meglepő módon Magyarországon 2017-ben újra megjelent a szamizdat. Miután az Orbán rendszer gyakorlatilag felszámolta a szabad nyomtatott sajtót és mivel a lakosságnak az a rétege, amelyik nem tájékozódik az internetről, az szinte csak a kormánypropagandát támogató orgánumokból tájékozódhat, ezért szükségessé vált egy új szamizdatújság megjelentetése és terjesztése.
 Hivatkozások:
