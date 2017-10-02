@@ -15,16 +15,6 @@ Demszky Gáborral nagyon sűrűn találkoztam, legalább hetente egyszer. Vele v
 
 *
 
-A kevés kivétel egyike az egyik szamizdat kiadó volt. Neki sok minden nem sikerült, sok könyvet elvittek tőle a rendőrök. Nem csoda, hogy sok kudarc érte, hiszen nem is igazán konspirált. Többnyire a saját, a rendőrök által jól ismert lakásában készítette a szamizdatot, ahelyett, hogy inkább egy kevésbé ismert helyet választott volna. Ez szerintem felért a „nulla” konspirációval. Sértettségében másokra gyakran rosszindulatú megjegyzéseket tett. Szerintem az irigység beszélt belőle. Még a legközelebbi munkatársaival is csak rövid ideig tudott kijönni.
-
-De hangsúlyozni szeretném, hogy a szamizdatosokra nem az ő viselkedése volt a jellemző, ő volt a kivétel. A legtöbb emberrel általában jól lehetett együttműködni. Nem írom le ennek az összeférhetetlen kiadónak a nevét. Neki ma is, amúgy is, elég baja van, melyet elsősorban ő maga okoz magának.
-
-*
-
-Másféle felosztásban is lehet beszélni a szamizdatosokról. Voltak, akik azt mondták, hogy két részre oszlott a társaság. Az „elitre” és a „plebejusokra”. Az „elitbe” tartoztak a Beszélő szerkesztői és esetleg még Demszky Gábor. A többiek meg voltak a „plebejusok”. Talán van némi igazság ebben a felosztásban is.
-
-*
-
 Külön megemlíteném Krassó Györgyöt. Krassó érdekes életmódot folytatott. Általában éjjel volt fent, egész délelőtt aludt, és nagyjából a délután második felében kelt fel. Ha valaki délután 1-2 óra felé látogatta meg, az neki még túl korán volt.
 Minden vendégéhez ez volt a szokásos első kérdése: „Kávé, tea, alkohol?” Így kérdezte meg, hogy mivel kínálhatja meg a vendéget. Ez a három szó a vendégei körében szólás-mondássá vált.
 
@@ -36,5 +26,11 @@ Végül megemlítem a szűkebb társaságomat, akikkel a leggyakrabban voltam eg
 
 Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere volt. Körülbelül 200-an voltunk Krassónál. A társaság összetételéről elmondanám, hogy természetesen nem ismertem mindenkit. Hozzánk, a kifejezett szamizdatosokhoz sok kívülálló fiatal csatlakozott ezen a szilveszter éjszakán a buli kedvéért. Bár akkor sem mobiltelefon, sem internet nem volt, a városi fiatalok mégis megneszelték a várható nagy buli hírét, és nagyon sokan jöttek el Krassó és a szamizdatosok bulijára.
 
-Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!
+Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!> 
 
+A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
+
+Meglepő módon Magyarországon 2017-ben újra megjelent a szamizdat. Miután az Orbán rendszer gyakorlatilag felszámolta a szabad nyomtatott sajtót és mivel a lakosságnak az a rétege, amelyik nem tájékozódik az internetről, az szinte csak a kormánypropagandát támogató orgánumokból tájékozódhat, ezért szükségessé vált egy új szamizdatújság megjelentetése és terjesztése.
+Hivatkozások:
+* [Az illegális sajtó - Szamizdat a Kádár korszakban](http://szamizdat.org/)
+* [http://bdk.blog.hu/2017/08/27/nyomtass_te_is_uj_szamizdat](Nyomtass te is! - Új szamizdat Magyarországon)
