@@ -28,9 +28,9 @@ Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere vol
 
 Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!> 
 
-A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
+![Az illegális Beszélő szerkesztői, 1980-as évek Gerő András-Pető Iván: Befejezetlen szocializmus. Képek a Kádár-korszakból. Tegnap és Ma Kulturális Alapítvány, Budapest, 1997, 187. kép. Fotó: Lugosi Lugo László](http://mek.oszk.hu/01900/01906/html/index697.html)A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
 
 Meglepő módon Magyarországon 2017-ben újra megjelent a szamizdat. Miután az Orbán rendszer gyakorlatilag felszámolta a szabad nyomtatott sajtót és mivel a lakosságnak az a rétege, amelyik nem tájékozódik az internetről, az szinte csak a kormánypropagandát támogató orgánumokból tájékozódhat, ezért szükségessé vált egy új szamizdatújság megjelentetése és terjesztése.
 Hivatkozások:
 * [Az illegális sajtó - Szamizdat a Kádár korszakban](http://szamizdat.org/)
-* [http://bdk.blog.hu/2017/08/27/nyomtass_te_is_uj_szamizdat](Nyomtass te is! - Új szamizdat Magyarországon)
+* [Nyomtass te is! - Új szamizdat Magyarországon](http://bdk.blog.hu/2017/08/27/nyomtass_te_is_uj_szamizdat)
