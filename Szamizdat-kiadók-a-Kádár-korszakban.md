@@ -8,26 +8,26 @@ A legismertebb magyar szamizdat-kiadvány a Beszélő volt, de az 1980-as évekb
 Néhány a legismertebb szamizdat-kiadó közül: ABC Független Kiadó, Áramlat Független Kiadó, Artéria Kiadó, Elsötétítés Kiadó, Magyar Szabadsajtó Kiadó, Katalizátor Iroda, Magyar Figyelő, Magyar Március Kiadó, Alulnézet Kiadó, SZETA, Inconnu Csoport. Ezekről a műhelyekről és az illegális sajtóról számos belső információt megtudhatunk egy személyes visszaemlékezésből.
 > ## Viszonyok a szamizdatos társaságban
 
-Bár nagyon nehéz megítélni, de becslésem szerint kb. 300-400-an lehettünk szamizdatosok. Ebbe beleértem a tényleges nyomtatási, kötési, kiadási tevékenységet végzőket, a szerzőket és azokat is, akik nemcsak saját „fogyasztásra” vettek át szamizdatokat, hanem terjesztették, tehát másoknak, ismerősöknek vagy kevésbé ismerősöknek is adtak el kiadványokat. Főleg budapestiek voltunk. Vidékiek is voltak, de azokkal ritkábban, rendszertelenül találkoztunk. Ennyi emberről nem vállalok teljes képet alkotni. Alapvetően a saját szempontomból írom le a dolgokat, azt, hogy én hogyan láttam a kapcsolataimat másokkal.
+> Bár nagyon nehéz megítélni, de becslésem szerint kb. 300-400-an lehettünk szamizdatosok. Ebbe beleértem a tényleges nyomtatási, kötési, kiadási tevékenységet végzőket, a szerzőket és azokat is, akik nemcsak saját „fogyasztásra” vettek át szamizdatokat, hanem terjesztették, tehát másoknak, ismerősöknek vagy kevésbé ismerősöknek is adtak el kiadványokat. Főleg budapestiek voltunk. Vidékiek is voltak, de azokkal ritkábban, rendszertelenül találkoztunk. Ennyi emberről nem vállalok teljes képet alkotni. Alapvetően a saját szempontomból írom le a dolgokat, azt, hogy én hogyan láttam a kapcsolataimat másokkal.
 
-Először is voltak azok, akikkel csak ritkábban, nem rendszeresen találkoztam. Ilyenek voltak például a Beszélő folyóirat szerkesztői, vagy az Égtájak Között-et készítők. A kapcsolatom ezekkel az emberekkel konkrét, tárgyszerű volt. Volt például valami közös, elvégzendő feladat, kinyomtatandó anyag stb. Ezeket rendben megbeszéltük, és mindenki a megbeszéltek szerint elvégezte a dolgát.
+> Először is voltak azok, akikkel csak ritkábban, nem rendszeresen találkoztam. Ilyenek voltak például a Beszélő folyóirat szerkesztői, vagy az Égtájak Között-et készítők. A kapcsolatom ezekkel az emberekkel konkrét, tárgyszerű volt. Volt például valami közös, elvégzendő feladat, kinyomtatandó anyag stb. Ezeket rendben megbeszéltük, és mindenki a megbeszéltek szerint elvégezte a dolgát.
 
-Demszky Gáborral nagyon sűrűn találkoztam, legalább hetente egyszer. Vele voltak közös kiadványaim. Megbeszéltük a dolgokat, és aztán mind a ketten elvégeztük, amit megbeszéltünk. Rendben ment minden. Az egymás közötti viszonyunkra szinte mindenkivel ez volt a jellemző.
+> Demszky Gáborral nagyon sűrűn találkoztam, legalább hetente egyszer. Vele voltak közös kiadványaim. Megbeszéltük a dolgokat, és aztán mind a ketten elvégeztük, amit megbeszéltünk. Rendben ment minden. Az egymás közötti viszonyunkra szinte mindenkivel ez volt a jellemző.
 
-*
+> *
 
-Külön megemlíteném Krassó Györgyöt. Krassó érdekes életmódot folytatott. Általában éjjel volt fent, egész délelőtt aludt, és nagyjából a délután második felében kelt fel. Ha valaki délután 1-2 óra felé látogatta meg, az neki még túl korán volt.
+> Külön megemlíteném Krassó Györgyöt. Krassó érdekes életmódot folytatott. Általában éjjel volt fent, egész délelőtt aludt, és nagyjából a délután második felében kelt fel. Ha valaki délután 1-2 óra felé látogatta meg, az neki még túl korán volt.
 Minden vendégéhez ez volt a szokásos első kérdése: „Kávé, tea, alkohol?” Így kérdezte meg, hogy mivel kínálhatja meg a vendéget. Ez a három szó a vendégei körében szólás-mondássá vált.
 
-Krassó mindig, mindenhonnan elkésett. Egyik alkalommal nagyon a lelkére kötöttem, hogy ne késsen el a találkozónkról, mert nekem utána tovább kellett mennem egy másik találkozóra. Jellemző, hogy ő még ekkor is elkésett! Ezek ellenére kedveltem őt. Állandóan sietett, rengeteget dohányzott. Gondolom, ezek is közrejátszottak abban, hogy szívbeteg volt, és sajnos, korán meghalt.
+> Krassó mindig, mindenhonnan elkésett. Egyik alkalommal nagyon a lelkére kötöttem, hogy ne késsen el a találkozónkról, mert nekem utána tovább kellett mennem egy másik találkozóra. Jellemző, hogy ő még ekkor is elkésett! Ezek ellenére kedveltem őt. Állandóan sietett, rengeteget dohányzott. Gondolom, ezek is közrejátszottak abban, hogy szívbeteg volt, és sajnos, korán meghalt.
 
-*
+> *
 
-Végül megemlítem a szűkebb társaságomat, akikkel a leggyakrabban voltam együtt. A kb. 20 fős, hozzám legközelebb álló társaság a közvetlen segítőtársaim, valamint a Katalizátor Iroda kiadó és az Inconnu szamizdatos művészeti csoport tagjaiból állt. Ők körülbelül 20 és 25 év közötti fiatalok voltak. Nagyon sokat voltunk együtt, gyakran tartottunk házibulikat, és jártunk koncertekre.
+> Végül megemlítem a szűkebb társaságomat, akikkel a leggyakrabban voltam együtt. A kb. 20 fős, hozzám legközelebb álló társaság a közvetlen segítőtársaim, valamint a Katalizátor Iroda kiadó és az Inconnu szamizdatos művészeti csoport tagjaiból állt. Ők körülbelül 20 és 25 év közötti fiatalok voltak. Nagyon sokat voltunk együtt, gyakran tartottunk házibulikat, és jártunk koncertekre.
 
-Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere volt. Körülbelül 200-an voltunk Krassónál. A társaság összetételéről elmondanám, hogy természetesen nem ismertem mindenkit. Hozzánk, a kifejezett szamizdatosokhoz sok kívülálló fiatal csatlakozott ezen a szilveszter éjszakán a buli kedvéért. Bár akkor sem mobiltelefon, sem internet nem volt, a városi fiatalok mégis megneszelték a várható nagy buli hírét, és nagyon sokan jöttek el Krassó és a szamizdatosok bulijára.
+> Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere volt. Körülbelül 200-an voltunk Krassónál. A társaság összetételéről elmondanám, hogy természetesen nem ismertem mindenkit. Hozzánk, a kifejezett szamizdatosokhoz sok kívülálló fiatal csatlakozott ezen a szilveszter éjszakán a buli kedvéért. Bár akkor sem mobiltelefon, sem internet nem volt, a városi fiatalok mégis megneszelték a várható nagy buli hírét, és nagyon sokan jöttek el Krassó és a szamizdatosok bulijára.
 
-Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!> 
+> Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!
 
 ## Beszélő a rendszerváltás után
 A korábban szamizdatkiadványként megjelenő és ekként terjesztett, sokszor elkobzott Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
