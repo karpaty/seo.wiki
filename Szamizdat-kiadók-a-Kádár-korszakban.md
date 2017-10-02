@@ -3,7 +3,7 @@ A _szamizdat_ eredeti jelentése "önkiadás", saját kiadás, magánkiadás. Az
 Később a kifejezés elterjedt, átszivárgott más nyelvekbe, és általában a keleti blokk lágyabb-szigorúbb diktatúráiban jelentette az illegális könyv- és lapkiadást, szórólapozást.
 A szamizdatok sikeres terjesztésének nagy jelentősége volt a fennálló rendszerek bomlasztásában, a hivatalos csatornákon megszűrt-fennakadt hírek és eszmék terjesztésében.
 ## A magyar szamizdat kiadók
-A legismertebb magyar szamizdat-kiadvány a Beszélő volt, de az 1980-as években, főleg a második felében, a Kádár-korszak felpuhulása idején megszaporodott a független kiadók száma. A hanyatló rendszer hatóságai ekkor már egyre enerváltabban léptek fel ezek ellen, inkább csak zaklatták (házkutatás, kiadványok elkobzása, bekísérés a rendőrségre, pénzbírságok) a szamizdatosokat. Ugyanígy a tüntetések (pl. a március 25-i megemlékezések) is egyre ritkábban vontak maguk után attrocitásokat.
+![a szamizdat beszélő](https://antikva.hu/images/item_image/644/159304.jpg)A legismertebb magyar szamizdat-kiadvány a Beszélő volt, de az 1980-as években, főleg a második felében, a Kádár-korszak felpuhulása idején megszaporodott a független kiadók száma. A hanyatló rendszer hatóságai ekkor már egyre enerváltabban léptek fel ezek ellen, inkább csak zaklatták (házkutatás, kiadványok elkobzása, bekísérés a rendőrségre, pénzbírságok) a szamizdatosokat. Ugyanígy a tüntetések (pl. a március 25-i megemlékezések) is egyre ritkábban vontak maguk után attrocitásokat.
 Néhány a legismertebb szamizdat-kiadó közül: ABC Független Kiadó, Áramlat Független Kiadó, Artéria Kiadó, Elsötétítés Kiadó, Magyar Szabadsajtó Kiadó, Katalizátor Iroda, Magyar Figyelő, Magyar Március Kiadó, Alulnézet Kiadó, SZETA, Inconnu Csoport. Ezekről a műhelyekről és az illegális sajtóról számos belső információt megtudhatunk egy személyes visszaemlékezésből.
 > ## Viszonyok a szamizdatos társaságban
 
@@ -28,7 +28,7 @@ Az egyik legemlékezetesebb „buli” ha jól emlékszem, 1986 szilvesztere vol
 
 Krassó talán a 3. emeleten lakott. A lakás természetesen teljesen tele volt emberekkel, de annál sokkal többen voltunk! Akkor éjjel még a ház lépcsőháza is tele volt velünk. Emlékezetes, nagy „kaland” volt!> 
 
-![Az illegális Beszélő szerkesztői, 1980-as évek Gerő András-Pető Iván: Befejezetlen szocializmus. Képek a Kádár-korszakból. Tegnap és Ma Kulturális Alapítvány, Budapest, 1997, 187. kép. Fotó: Lugosi Lugo László](http://mek.oszk.hu/01900/01906/html/index697.html)A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
+A Demszky-féle Beszélőről még tudni kell, hogy nem szűnt meg a rendszerváltás után, előbb engedélyezett és ingen népszerű hetilappá vált, majd egyfajta "elit" folyóirattá alakult, elég kevesen olvassák. Nem sokkal a rendszerváltás után 3 vaskos kötetben kiadták a Beszélő hőskorának minden anyagát.
 
 Meglepő módon Magyarországon 2017-ben újra megjelent a szamizdat. Miután az Orbán rendszer gyakorlatilag felszámolta a szabad nyomtatott sajtót és mivel a lakosságnak az a rétege, amelyik nem tájékozódik az internetről, az szinte csak a kormánypropagandát támogató orgánumokból tájékozódhat, ezért szükségessé vált egy új szamizdatújság megjelentetése és terjesztése.
 Hivatkozások:
