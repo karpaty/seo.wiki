@@ -2,8 +2,8 @@
 A _szamizdat_ eredeti jelentése "önkiadás", saját kiadás, magánkiadás. Az orosz nyelvhasználatban jelent meg a szovjet érában a goszizdat (állami kiadás) összetétel mintájára és az annak ellenében, a cenzúrahatóság engedélye nélkül megjelentetett kiadványokat jelentette. Az orosz nyelvben szokásos a rövidített szóalakokból képzett összetétel, jelen esetben az izdat az izdatyelsztvo (kiadó), a gosz a gosszudarszvennoje (állami) rövidítése, a "szam" önmagában is értelmes: egyedül, egymagam, "ön-".
 Később a kifejezés elterjedt, átszivárgott más nyelvekbe, és általában a keleti blokk lágyabb-szigorúbb diktatúráiban jelentette az illegális könyv- és lapkiadást, szórólapozást.
 A szamizdatok sikeres terjesztésének nagy jelentősége volt a fennálló rendszerek bomlasztásában, a hivatalos csatornákon megszűrt-fennakadt hírek és eszmék terjesztésében.
-## A magyar szamizdat kiadók
-![a szamizdat beszélő](https://axioart.com/images/live_images/200/3733/440.jpg)
+![a szamizdat beszélő](https://axioart.com/images/live_images/200/3733/440.jpg)## A magyar szamizdat kiadók
+
 A legismertebb magyar szamizdat-kiadvány a Beszélő volt, de az 1980-as években, főleg a második felében, a Kádár-korszak felpuhulása idején megszaporodott a független kiadók száma. A hanyatló rendszer hatóságai ekkor már egyre enerváltabban léptek fel ezek ellen, inkább csak zaklatták (házkutatás, kiadványok elkobzása, bekísérés a rendőrségre, pénzbírságok) a szamizdatosokat. Ugyanígy a tüntetések (pl. a március 25-i megemlékezések) is egyre ritkábban vontak maguk után attrocitásokat.
 Néhány a legismertebb szamizdat-kiadó közül: ABC Független Kiadó, Áramlat Független Kiadó, Artéria Kiadó, Elsötétítés Kiadó, Magyar Szabadsajtó Kiadó, Katalizátor Iroda, Magyar Figyelő, Magyar Március Kiadó, Alulnézet Kiadó, SZETA, Inconnu Csoport. Ezekről a műhelyekről és az illegális sajtóról számos belső információt megtudhatunk egy személyes visszaemlékezésből.
 > ## Viszonyok a szamizdatos társaságban
