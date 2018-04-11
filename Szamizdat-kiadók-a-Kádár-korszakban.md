@@ -36,7 +36,7 @@ A korábban szamizdatkiadványként megjelenő és ekként terjesztett, sokszor 
 
 Meglepő módon Magyarországon 2017-ben újra megjelent a szamizdat. Miután az Orbán rendszer gyakorlatilag felszámolta a szabad nyomtatott sajtót és mivel a lakosságnak az a rétege, amelyik nem tájékozódik az internetről, az szinte csak a kormánypropagandát támogató orgánumokból tájékozódhat, ezért szükségessé vált egy új szamizdatújság megjelentetése és terjesztése.
 Hivatkozások:
-* [Az illegális sajtó - Szamizdat a Kádár korszakban](http://szamizdat.org/)
+* [Az illegális sajtó - Szamizdat a Kádár korszakban](http://szamizdat.balla.biz/)
 * [Nyomtass te is! - Új szamizdat Magyarországon](http://bdk.blog.hu/2017/08/27/nyomtass_te_is_uj_szamizdat)
 ![Az illegális Beszélő szerkesztői](http://mek.oszk.hu/01900/01906/html/cd9/kepek/irodalomtortenet/ir341bszoc187.jpg)
 Az illegális Beszélő szerkesztői, 1980-as évek. Gerő András-Pető Iván: Befejezetlen szocializmus. Képek a Kádár-korszakból. Tegnap és Ma Kulturális Alapítvány, Budapest, 1997, 187. kép. Fotó: Lugosi Lugo László
