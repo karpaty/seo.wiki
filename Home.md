@@ -9,4 +9,6 @@ A rendszer alá tartozó főbb honlapok:
 
 * [Télikert gyártás - Terasz beépítés ára](https://github.com/karpaty/seo/wiki/T%C3%A9likert:-Teraszbe%C3%A9p%C3%ADt%C3%A9s-%C3%A1ra) - Télikertek tervezése, elkészítése, helyszíni beszerelése
 
-* [Laptop akkumulátor szaküzlet](https://github.com/karpaty/seo/wiki/Laptop-akkumul%C3%A1tor-szak%C3%BCzlet) - Asus, Acer vagy Dell laptop/notebook akkumulátorra, legyen szó gyári vagy helyettesítő modellről, 1 éves cseregaranciát biztosítunk. A garanciális ügyintézés rendkívül gyors és zökkenőmentes.
+* [Laptop akkumulátor szaküzlet](https://github.com/karpaty/seo/wiki/Laptop-akkumul%C3%A1tor-szak%C3%BCzlet) - Asus, Acer vagy Dell laptop/notebook akkumulátorra, legyen szó gyári vagy helyettesítő modellről, 1 éves cseregaranciát biztosítunk. A garanciális ügyintézés rendkívül gyors és zökkenőmentes
+
+* [Notebook választás akkumulátor szerint](https://github.com/karpaty/seo/wiki/Notebook-v%C3%A1laszt%C3%A1s-akkumul%C3%A1tor-szerint) - Budapesten a 13. kerületben márkaszerviz (Asus laptopszervíz) optimalizált minőségű gyári és utángyártott akkumulátort és töltőt kínál megvásárlásra ügyfeleinek, online rendelés is lehetséges
