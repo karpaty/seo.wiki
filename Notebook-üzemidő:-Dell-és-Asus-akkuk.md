@@ -1,9 +1,10 @@
 # Laptop üzemidő - akkumulátor üzemidő
 Nemigen akad ma már egyetemi hallgató, akinek ne lenne hordozható személyi számítógépe. A Lenovo, Dell vagy Asus akku üzemideje meghatározó szempont vásárlásnál és fontos tényező a laptop működését érintően. A **laptop üzemidő** per definitionem az az időhossz, ameddig a telep egyetlen teljes töltéssel képes működtetni a noteszgépet (szeretjük ezt a magyaros kifejezést). _A notebook üzemidő_ az akku kapacitásától függ elsődlegesen, de függ a fogyasztástól is és egy átlagosnak gondolt napi használatra adják meg a gyártók órában. A márkás Dell Inspiron és Asus Zenbook modellek és eredeti gyári akkutelepek esetében ez akár 10-12 óra is lehet, legalábbis ennyi szerepel a termék specifikációjában, ám a valóságban egyetlen teljes feltöltésnél reálisabb csupán 7-8 órányi biztonságos üzemidőre számítanunk átlagos igénybevétel mellett. 
 
+# Laptop töltő - szerviz Budapest
+ ![asus laptop akkumulátor - töltő](http://laptopszerviz.eu/wp-content/uploads/2018/03/xasus-akkumulator-tipus-300x225.jpg.pagespeed.ic.PRQEKx-bfP.webp)
 
-
-Nem szabad számításon kívül hagyni a laptop töltő minőségét sem. A jó, eredeti gyári töltő kihozza az aksiból a maximumot, míg egy kínai utángyártott adapter akár 30-45 %-kal is csökkenthető az áramforrás üzemidejét.
+Nem szabad számításon kívül hagyni a laptop töltő minőségét sem. A jó, eredeti gyári töltő kihozza az aksiból a maximumot, míg egy kínai utángyártott adapter akár 30-45 %-kal is csökkenthető az áramforrás üzemidejét. Érdemes tehát a budapesti szervíz szolgáltatását igénybe véve [eredeti laptop töltő](https://www.laptophardware.hu/laptop-tolto/) vásárlásáról időben gondoskodni. Erre a www.laptophardware.hu cím alatt működő webáruház kiválóan alkalmas.
 
 ## Világelső cég, kiváló ár-érték arány
 
