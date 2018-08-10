@@ -13,5 +13,7 @@ A rendszer alá tartozó főbb honlapok:
 
 * [Notebook választás akkumulátor szerint](https://github.com/karpaty/seo/wiki/Notebook-v%C3%A1laszt%C3%A1s-akkumul%C3%A1tor-szerint) - Budapesten a 13. kerületben márkaszerviz (Asus laptopszervíz) optimalizált minőségű gyári és utángyártott akkumulátort és töltőt kínál megvásárlásra ügyfeleinek, online rendelés is lehetséges
 
+* [Laptop üzemidő: Dell és Asus akkumulátorok és töltők](https://github.com/karpaty/seo/wiki/Notebook-%C3%BCzemid%C5%91:-Dell-%C3%A9s-Asus-akkuk) - A hordozható számítógépek biztonságos üzemideje az akkumuátor kapacitásától és a készülük igénybevételétől függ. Érdemes eredeti gyári töltőt használni minden laptopmárkához. A budapesti szervizben mindig vásárolható Dell akku, Asus töltő garanciával 
+
 <h2>Laptop szervizek Budapesten</h2>
  <p><img src="http://bdk.hhrf.org/budapest/statikus/laptop-service-bp.jpg" alt="laptop szerviz budapest" width="40%" align="right" />A magyar főváros bővelkedik PC szerviz szolgáltatásokban. Az utóbbi években különösen sokat fejlődött <em>az IT és számítástechnikai service szolgálat</em>. Mivel az internethasználók körében a hordozható számítógépek már nagyobb számban fordulnak elő, mint az asztali komputere, érthetően <strong>a laptop szervizek száma és ugrásszerűen megnőt</strong>, gyakorlatilag nincsen olyan belvárosi utcája Budapestnek, ahol márkaszervizt vagy garancián túli javítóműhelyt ne találnánk. Az utóbbiak gyakran alkatrész szakáruházként is működnek nyitvatartási időben.
