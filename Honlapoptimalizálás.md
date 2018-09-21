@@ -12,4 +12,4 @@ Bízhatunk tehát abban, ha oldalunk sok és változatos információt ad tárgy
 
 * [honlap keresőoptimalizálás - Google első helyre kerülés - legjobb használt laptop](http://weblaptop.net/weboptimalizalas-weblap-optimalizalas/)
 * Google mobil marketing: organikus keresőtalálat optimalizálás - tömeges sms
-* [Első helyen a Google honlapoptimalizálás - web seo] (http://elsohely.net/honlapoptimalizalas-google/)
+* [Első helyen a Google honlapoptimalizálás - web seo](http://elsohely.net/honlapoptimalizalas-google/)
