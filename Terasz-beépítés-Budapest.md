@@ -13,8 +13,8 @@ Télikertek gyors létesítésének az ár-érték arányt tekintve a legolcsób
 
 ![terasz és télikert építés - pihenőszoba](https://terasztelikert.hu/wp-content/uploads/2017/10/pihenoszoba-telikert-768x406.jpg)
 
-![Télikertek tervezése - üvegterasz beépítés](https://telikertepites.net/wp-content/uploads/2014/04/telikertepites.net-1-300x225.jpg)
+Növényszoba a lakásban - szobakert berendezése társalgónak, szabadidős pihenőszobáknak, amelyek a kellemes időtöltést szolgálják.
 
 Déli növények elhelyezése. Mediterrán és karibi télikertek tervezése, gyártása és azonnali beszerelése a fővárosban. Műanyag és alumínium ajtó, ablak készítése. Zöld energia:
 
-[Üvegház hatás (Terasz beépítés Budapest)](https://terasztelikert.hu/) hasznosítása és a globális felmelegedés akadályozása. Pálmaház vidéki kastélyokban. Fa szerkezetű télikertek építése Budapesten. A beépített teraszok stílusa nem mindig illik a lakóházhoz - saját lakatos műhely és szaktanácsadás a megoldás. Típusok: hőszigetelt, kilapozható, tolóajtós, üvegtetős beépített terasz, ámbitus. Eltolós üvegfalak, nyitható üvegtető. Egész országban elérhető garanciával. Bízza profikra a munkát. Fém és műanyag ablakok, alumínium ablakíves alkov. Télikert árak - terasz beépítés házilag hőszigetelt üveggel
+[Üvegház hatás (Terasz beépítés Budapest)](https://terasztelikert.hu/) hasznosítása és a globális felmelegedés akadályozása. Pálmaház vidéki kastélyokban. Fa szerkezetű télikertek építése Budapesten. A beépített teraszok stílusa nem mindig illik a lakóházhoz - saját lakatos műhely és szaktanácsadás a megoldás. Típusok: hőszigetelt, kilapozható, tolóajtós, üvegtetős beépített terasz, ámbitus. Eltolós üvegfalak, nyitható üvegtető. Egész országban elérhető garanciával. Bízza profikra a munkát. Fém és műanyag ablakok, alumínium ablakíves alkov, manzárd. Télikert árak - terasz beépítés házilag hőszigetelt üveggel Magyarország egész területén.
