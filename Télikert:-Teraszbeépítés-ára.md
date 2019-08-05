@@ -2,11 +2,11 @@
 
 # Télikertek gyártása - terasz beépítési árak
 A télikertekké kialakított üvegszobák lakásunk díszei, amelyekben tetszésünk szerint helyezhetünk el délszaki növényeket, citrom- és narancsfákat, de alakíthatjuk úgy is, hogy növények ne igazán teleljenek benne, hanem használhatjuk a szabadidő kényelmes eltöltésére is, laptopozhatunk, ha van WiFi. Ugyanis manapság azonban [télikerteket már csak el-elvétve építenek Budapesten kifejezetten egzotikus karibi vagy mediterrán növények teleltetésére](http://szolgaltatas.honlap.ru/telikert-epites-budapesten/). Sokkal inkább lakberendezési látványosság, a luxus egyik kifejezője lett, mely létesítmény emellett kényelmi és élettani funkciókat is elláthat, így a maga haszna is megvan, munkára is jó, ha van egy jó notebook a birtokunkban. Célszerű már a tervezési szakaszban eldönteni, milyen célból akarunk télikertet létesíteni, melyik funkciójára szeretnénk helyezni a hangsúlyt akkor, amikor valóban használni kezdjük. Nem feltétlenül számít luxuskiadásnak, lévén a télikert beépítés legegyszerűbb módja, ha a házhoz tartozó kerti teraszt építjük be télikertnek. Ilyenkor ésszerű arra törekedni, hogy a télikert látványos, attraktív része legyen otthonunknak minden évszakban és hogy növelje házunk piaci értékét. Ha ez megvalósul, akkor igazán mellékes, hogy egzotikus növényeket, délszaki virágokat is nevelünk benne vagy ide telepítjük a házilag termesztett kakaót, kivit, fügekaktuszt a piacinál jobb áron. A terasz építés, beüvegezés lehetőségeiről, a télikertek típusairól, gyártási technológiájukról bővebben: 
-[terasztelikert.hu/telikertek-epitese Budapesten télikertek építése](https://terasztelikert.hu/telikertek-epitese/) 
+[http://google.elsohely.net/telikert-gyartas-es-epites/ Budapesten télikertek építése](http://google.elsohely.net/telikert-gyartas-es-epites/) 
 
 ## Ivóvíz fertőtlenítés a beépített teraszon
 
-![télikert típusok - erkély beépítés](https://terasztelikert.hu/wp-content/uploads/2017/09/erkely-telikertepites-300x225.jpg)
+![téliker budapest](http://google.elsohely.net/wp-content/uploads/2016/04/telikert-gyartas-budapest.jpg)
 
 Sokan csak azért építtetik be teraszukat, hogy legyen hová tenni a szobanövényeket, vagy hogy a fűtési számla csökkentése céljából a lakásunk és a külvilág közé hőszigetelő, egyben energiatakarékos lakásrészt hozzunk létre. Mivel a télikertet megújuló energia, a napfény fűti, így az ára megtérül néhány év alatt, és a természet megóvása terén is zöldmarketing megoldást találtunk a terasz beépítésével. Ugyanakkor házi ivóvíz fertőtlenítő berendezés elhelyezésére is alkalmas.
 
