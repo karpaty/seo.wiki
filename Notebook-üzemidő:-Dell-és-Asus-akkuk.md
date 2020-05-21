@@ -17,6 +17,6 @@ A szakmai körökben mértékadónak számító laptopmag.com értékelése szer
 * Acer
 - az értékelés hat objektív szempont szerint történt a múlt év végén. Érdemes tudni, hogy korábban évekig az Apple vezette a legjobb laptopmárkák rangsorát.
 
-* [Laptop üzemidő - Asus akkumulátor a szervizből](http://laptopszerviz.eu/asus-akkumulator-laptop-uzemido/)
+* [Laptop üzemidő - Asus akkumulátor a szervizből](https://ungparty.blog.hu/2017/08/03/laptop-leghosszabb-akku-uzemido)
  
 Továbbra is érdemes bennfentes infókat és véleményeket olvasni az adottakon kívül Lenovo, Acer és HP akkuk strapabírásáról. Ezek használatára nézve is érvényes: egyes akkumulátorfajták csak bizonyos notebook típusokhoz alkalmazhatók. A tölthető telepek sokfélesége olyan kegyelmi adottság, amely miatt a Dell akku szerviz Budapesten jól jár.
