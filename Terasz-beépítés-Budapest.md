@@ -3,7 +3,7 @@
 
 # Teraszok beépítése Budapesten
 
-![beépített télikert - üveg terasz beépítés bp.](https://terasztelikert.hu/wp-content/uploads/2018/08/koburkolat-beepitett-terasz.jpg)
+![beépített télikert - üveg terasz beépítés bp.](http://elsohely.net/wp-content/uploads/2020/09/teraszfutes-sotetsugarzok.jpg)
 
 [Teraszbeépítés = legolcsóbb mód a télikert építésre. Bejárati terasz beüvegezése révén növekszik a lakótér. Növények elhelyezése. Erkélybeépítés Budapest: üveg tető, ablakok](http://tartalommarketing.net/budapest-terasz-mobil-telikert/) - Utcai vagy Kerti teraszára vagy emeleti erkélyére szeretne télikertet olcsón? Kérje a budapesti építők díjmentes ajánlatát! Céges szolgáltatások: helyreállítás és építkezés, felújítások, szerelés, javítás.
 
@@ -11,7 +11,7 @@ Télikertek gyors létesítésének az ár-érték arányt tekintve a legolcsób
 
 [Télikert árak - terasz beépítés házilag hőszigetelt üveggel](http://terasz.cafeblog.hu/telikertek-terasz-beepites-bp/)
 
-![terasz és télikert építés - pihenőszoba](https://terasztelikert.hu/wp-content/uploads/2017/10/pihenoszoba-telikert-768x406.jpg)
+![terasz és télikert építés - pihenőszoba](http://infrafutes.optimalizalas.url.ph/infrapanel-kulteri-terasz.jpg)
 
 Növényszoba a lakásban - szobakert berendezése társalgónak, szabadidős pihenőszobáknak, amelyek a kellemes időtöltést szolgálják.
 
