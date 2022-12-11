@@ -1,5 +1,5 @@
 ## **Szerviz-szolgáltatások Budapesten**
-Laptopszervíz Budapest három pontján: Notebook és tablet készülékek szerelése, javítása, alkatrészcsere. Minden javítóműhely megfelelő arukészlettel rendelkezik, a központi alkatrészraktár kínálata pedig egyik egyedülálló nemcsak a fővárosban, hanem Magyarországon is. PC SERVICE BP - professzionális számítástechnikai szaküzlet és szervizszolgálat
+Laptopszervíz Budapest két pontján: Notebook és tablet készülékek szerelése, javítása, alkatrészcsere. Minden javítóműhely megfelelő árukészlettel rendelkezik, a központi alkatrészraktár kínálata pedig egyik egyedülálló nemcsak a fővárosban, hanem Magyarországon is. PC SERVICE BP - professzionális számítástechnikai szaküzlet és szervizszolgálat
 ![laptop akkumulátor budapest](https://web.archive.org/web/20170606203543im_/https://www.laptophardware.hu/thumb/?src=%2Ffiles%2Fimages_product%2Fshared%2Fdell-inspiron-3521-5521-vostro-2521-utangyartott-uj-6-cellas-laptop-akkumulator-type-mr90y-6hy59infonelkuljpg.jpg&w=400&hash=7b3146ada7f25156658c72c3946da1d7) 
 ## Alaplap szintű szerelés, javítás
 A művelet költsége: előzetes javítási árajánlat alapján. Átfutási idő 3-15 munkanap.
@@ -11,7 +11,9 @@ Hangos, kerregő vagy teljesen megállt ventilátorok, hűtőegységek cseréje.
 A művelet költsége: függ a laptop típusától
 ## DC-tápaljzat csere:
 Törött, leégett, megrongálódott tápcsatlakozó cseréje. A művelet költsége: a helyben kalkulált ár tartalmazza az új tápaljzat árát is
-Átfutási idő 2-3 munkanap. Bővebb információ a szolgáltatásunkról az alábbi linken tálalható: Laptop szerviz
+Átfutási idő 2-3 munkanap. Bővebb információ a szolgáltatásokról a Laptop szerviz weboldalán
+## Notebook töltő adapter vásárlás:
+A szaküzlet és webáruház kínálatából
 
 # Laptop akkumulátor webáruház és notebook szaküzlet
 
@@ -32,7 +34,7 @@ Kiváló minőségű (A+) Japán cellákból készült Asus laptop akkumulátor 
 1. Mert a megvásárolandó Gateway laptop akkumulátor élettartama sem csökken, a Laptop-Szerviz-Budapest kínálatában Dell Inspiron N5010 laptop akkumulátor, új, gyárival megegyező minőségű helyettesítő, 6 cellás (4400mAh)
 Kiváló minőségű (A+) Japán cellákból készült Dell J1KND laptop akkumulátor. Dell Inspiron N5010 laptop akkumulátor, új, gyárival megegyező minőségű helyettesítő, 6 cellás (4400mAh), ezért a cellák fokozottan érzékenyek a fagypont alatti és a szobahőmérséklet feletti tartományokra.
 
-További részletek: Akku szervíz és szaküzlet Budapest [Laptop és notebook akkumulátor csere azonnal készletről.](https://www.laptophardware.hu/laptop-tolto) Gyors kiszállítás, garancia.
+További részletek: Akku szervíz és szaküzlet Budapest [Laptop töltő és notebook akkumulátor csere azonnal készletről.](https://www.laptophardware.hu/laptop-tolto) Gyors kiszállítás, garancia.
 
 Alkatrészek: _AC adapter, Akku bank, Alsó burkolat, Felső burkolat, Használt Notebook, alaplap, autós töltő, Billentyűzet, CMOS elem, DC jack aljzat, dokkoló, DVD Hűtés, HDD adapter, kijelző védő fólia, LCD inverter, mobilinternet modem, laptop processzor, szerviz alkatrész, tartozék, videokártya, WIFI kártya, winchester, zsanér, LCD kábel, SSD (Solid-State Drive), _
 _Tablet autós töltő, Tablet DC jack aljazat, Tablet töltő _
