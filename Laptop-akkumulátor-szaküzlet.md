@@ -14,6 +14,7 @@ Törött, leégett, megrongálódott tápcsatlakozó cseréje. A művelet költs
 Átfutási idő 2-3 munkanap. Bővebb információ a szolgáltatásokról a Laptop szerviz weboldalán
 ## Notebook töltő adapter vásárlás:
 A szaküzlet és webáruház kínálatából
+![laptop töltő vásárlás](https://www.laptophardware.hu/phpthumb/?src=%2Ffiles%2Fimages_product%2Fshared%2FAsusUX303TP30019V3.42A65W4mm1.35mmlaptoptlt0A001000459000A00100441200.jpg&w=400&f=webP&hash=e078d05ff5a3a79c7b709eb5b474fa90)
 
 # Laptop akkumulátor webáruház és notebook szaküzlet
 
