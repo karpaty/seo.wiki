@@ -14,10 +14,11 @@ Törött, leégett, megrongálódott tápcsatlakozó cseréje. A művelet költs
 Átfutási idő 2-3 munkanap. Bővebb információ a szolgáltatásokról a Laptop szerviz weboldalán
 ## Notebook töltő adapter vásárlás:
 A szaküzlet és webáruház kínálatából
+
 ![laptop töltő vásárlás](https://www.laptophardware.hu/phpthumb/?src=%2Ffiles%2Fimages_product%2Fshared%2FAsusUX303TP30019V3.42A65W4mm1.35mmlaptoptlt0A001000459000A00100441200.jpg&w=400&f=webP&hash=e078d05ff5a3a79c7b709eb5b474fa90)
 
-# Laptop akkumulátor webáruház és notebook szaküzlet
-
+# Laptop akkumulátor és töltő webáruház, szaküzlet
+**A forgalmazó weboldalán olvashatjuk**
 ## Tíz +1 ok, hogy miért nálunk vásárolj laptop akkut
 ### Azért:
 1. Mert 2017-ben Magyarországon nekünk van a legnagyobb online raktárkészletünk **Asus laptop akkumulátorból** és Dell notebook töltőből, és ez a raktárkészlet gyorsan forog, így Neked mindig friss gyártású (egyenesen a gyárból kapott) Lenovo notebook akkut tudunk adni. Nem áll évekig a Salgó-polcon mint máshol, hosszabb ideig tudod majd használni.
@@ -37,5 +38,5 @@ Kiváló minőségű (A+) Japán cellákból készült Dell J1KND laptop akkumul
 
 További részletek: Akku szervíz és szaküzlet Budapest [Laptop töltő és notebook akkumulátor csere azonnal készletről.](https://www.laptophardware.hu/laptop-tolto) Gyors kiszállítás, garancia.
 
-Alkatrészek: _AC adapter, Akku bank, Alsó burkolat, Felső burkolat, Használt Notebook, alaplap, autós töltő, Billentyűzet, CMOS elem, DC jack aljzat, dokkoló, DVD Hűtés, HDD adapter, kijelző védő fólia, LCD inverter, mobilinternet modem, laptop processzor, szerviz alkatrész, tartozék, videokártya, WIFI kártya, winchester, zsanér, LCD kábel, SSD (Solid-State Drive), _
+Alkatrészek: _AC adapter, Akku bank, Alsó burkolat, Felső burkolat, Használt és utángyártott notebook töltő, alaplap, autós töltő, Billentyűzet, CMOS elem, DC jack aljzat, dokkoló, DVD Hűtés, HDD adapter, kijelző védő fólia, LCD inverter, mobilinternet modem, laptop processzor, szerviz alkatrész, tartozék, videokártya, WIFI kártya, winchester, zsanér, LCD kábel, SSD (Solid-State Drive), _
 _Tablet autós töltő, Tablet DC jack aljazat, Tablet töltő _
