@@ -1,5 +1,6 @@
 A rendszer alá tartozó főbb honlapok:
 
+[Milyen munkaterületeken ajánlható használt laptop használata?](https://github.com/karpaty/seo/wiki/Milyen-munkater%C3%BCleteken-aj%C3%A1nlhat%C3%B3-haszn%C3%A1lt-laptop-haszn%C3%A1lata%3F) - A használt, jó esetben fel is újított hordozható számítógép használata akkor ajánlható, ha az érintett olyan munkaterületen dolgozik, ahol nem szükséges a legújabb és leggyorsabb hardver.
 
 * [Mi a Google keresőoptimalizálás? SEO alapok kezdőknek](https://github.com/karpaty/seo/wiki/Google-keres%C5%91-optimaliz%C3%A1l%C3%A1s) - Google-helyezések javítása, első keresőtalálati eredményoldalra kerülés
 
