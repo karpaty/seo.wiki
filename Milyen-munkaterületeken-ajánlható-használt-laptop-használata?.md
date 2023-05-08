@@ -19,6 +19,8 @@ Távmunkára alkalmasak lehetnek olyan notebookok, amelyek megfelelnek az alább
 
 ## Árkülönbség új ás használt modellek között
 
+![használt laptop webáruházból](https://m.blog.hu/la/laptopok/image/hasznalt-laptop-arak.jpg)
+
 Például a [Laptophardvare.hu webáruházban sok megbízható használt laptop modell ára](https://www.laptophardware.hu/hasznalt-notebook) sokkal olcsóbb az újakhoz képest:
 
 * Dell Inspiron 15 3000 (3511) Black - Laptop - Intel Core i5 1135G7 Tiger Lake, 15.6" VA matt 1920 × 1080, 16GB RAM DDR4, Intel Iris Xe Graphics, 512GB SSD , webkamera, USB 3.2 Gen 1, WiFi 5, tömege 1,73 kg, Windows 11 Home3. Új ára: 319 900 Ft. **Használt ára: 250 000 Ft**.
