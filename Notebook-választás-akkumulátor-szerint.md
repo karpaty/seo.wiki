@@ -1,4 +1,4 @@
-Autót nemigen választanak aszerint hogy elég jó az akkumulátorja. A laptopnak azonban éppen az aksi a leggyengébb pontja, ezért indokolt, hogy az elektromos erőforrás minőségi mutatói sokat nyomja meg a latban a notebook vásárlásakor, hiszen senki sem szeretné akár már néhány hónap múlva lecserélni az akkut amiatt, hogy egyre rövidebb időn keresztül képes a független áramforrás szerepét játszani. Érdemes tehát feltenni a kérdést, hogy
+````Autót nemigen választanak aszerint, hogy elég jó az akkumulátorja. A laptopnak azonban éppen az aksi a leggyengébb pontja, ezért indokolt, hogy az elektromos erőforrás minőségi mutatói sokat nyomja meg a latban a notebook vásárlásakor, hiszen senki sem szeretné akár már néhány hónap múlva lecserélni az akkut amiatt, hogy egyre rövidebb időn keresztül képes a független áramforrás szerepét játszani. Érdemes tehát feltenni a kérdést, hogy
 
 # Melyik a legmegbízhatóbb laptop? #
 
