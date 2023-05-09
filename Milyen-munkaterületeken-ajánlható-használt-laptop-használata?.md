@@ -17,7 +17,7 @@ Távmunkára alkalmasak lehetnek olyan notebookok, amelyek megfelelnek az alább
 * Hsszú üzemidejük és gyors a töltésük ahhoz, hogy ne legyen gond az akkumulátor áramszolgáltatásával.
 * Munkaállomásunk rendelkezzen biztonságos és stabil internetkapcsolattal ahhoz, hogy elérjük az online felületeket és adatbázisokat.
 
-## Árkülönbség új ás használt modellek között
+## Árkülönbség új és használt modellek között
 
 ![használt laptop webáruházból](https://m.blog.hu/la/laptopok/image/hasznalt-laptop-arak.jpg)
 
